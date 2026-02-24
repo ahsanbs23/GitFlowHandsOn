@@ -1,0 +1,15 @@
+D:\source\GitFlowSession\POC\bin\Debug\net10.0\POC.exe
+D:\source\GitFlowSession\POC\bin\Debug\net10.0\POC.deps.json
+D:\source\GitFlowSession\POC\bin\Debug\net10.0\POC.runtimeconfig.json
+D:\source\GitFlowSession\POC\bin\Debug\net10.0\POC.dll
+D:\source\GitFlowSession\POC\bin\Debug\net10.0\POC.pdb
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.AssemblyInfoInputs.cache
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.AssemblyInfo.cs
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.csproj.CoreCompileInputs.cache
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.sourcelink.json
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.dll
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\refint\POC.dll
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.pdb
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\POC.genruntimeconfig.cache
+D:\source\GitFlowSession\POC\obj\Debug\net10.0\ref\POC.dll
